@@ -1,4 +1,4 @@
-Smart Vehicle IoT Tracker
+- Smart Vehicle IoT Tracker
 This project is a basic firmware implementation of a smart vehicle IoT tracker using the ESP32-S3 microcontroller. I developed this project using Embedded C in VS Code with the ESP-IDF framework.
 
 The main objective is to monitor vehicle location, vehicle information and movement, and eventually send the collected data to a cloud server through a 4G module.
@@ -28,7 +28,7 @@ Module	Interface	GPIO pins
 - Status LED	GPIO	2
 
 
-How to Build
+- How to Build
 Open the project folder in VS Code and activate the ESP-IDF environment. Run the following commands in the ESP-IDF terminal:
 idf.py set-target esp32s3
 idf.py build
