@@ -21,11 +21,11 @@ Current Implementation
  
 GPIO Configuration
 Module	Interface	GPIO pins
--GPS	UART2	TX: 17, RX: 16
--4G modem	UART1	TX: 4, RX: 5
--CAN transceiver	TWAI	TX: 6, RX: 7
--MPU6050	I2C	SDA: 21, SCL: 8
--Status LED	GPIO	2
+- GPS	UART2	TX: 17, RX: 16
+- 4G modem	UART1	TX: 4, RX: 5
+- CAN transceiver	TWAI	TX: 6, RX: 7
+- MPU6050	I2C	SDA: 21, SCL: 8
+- Status LED	GPIO	2
 
 
 How to Build
