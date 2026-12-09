@@ -1,5 +1,5 @@
-- Smart Vehicle IoT Tracker
-This project is a basic firmware implementation of a smart vehicle IoT tracker using the ESP32-S3 microcontroller. I developed this project using Embedded C in VS Code with the ESP-IDF framework.
+- Smart Vehicle IoT Tracker.
+- This project is a basic firmware implementation of a smart vehicle IoT tracker using the ESP32-S3 microcontroller. I developed this project using Embedded C in VS Code with the ESP-IDF framework.
 
 The main objective is to monitor vehicle location, vehicle information and movement, and eventually send the collected data to a cloud server through a 4G module.
 Tools Used
