@@ -9,7 +9,7 @@ Tools Used
 - FreeRTOS
 - ESP32-S3
 
-- 
+ 
 Current Implementation
 - GPS communication using UART2 to receive raw NMEA data.
 - 4G modem UART initialization and a basic AT command transmission function.
@@ -18,14 +18,14 @@ Current Implementation
 - Separate FreeRTOS tasks for GPS and CAN reception.
 - Status LED control using GPIO.
 
-- 
+ 
 GPIO Configuration
 Module	Interface	GPIO pins
-GPS	UART2	TX: 17, RX: 16
-4G modem	UART1	TX: 4, RX: 5
-CAN transceiver	TWAI	TX: 6, RX: 7
-MPU6050	I2C	SDA: 21, SCL: 8
-Status LED	GPIO	2
+-GPS	UART2	TX: 17, RX: 16
+-4G modem	UART1	TX: 4, RX: 5
+-CAN transceiver	TWAI	TX: 6, RX: 7
+-MPU6050	I2C	SDA: 21, SCL: 8
+-Status LED	GPIO	2
 
 
 How to Build
