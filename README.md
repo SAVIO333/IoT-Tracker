@@ -30,11 +30,11 @@ Module	Interface	GPIO pins
 
 - How to Build
 Open the project folder in VS Code and activate the ESP-IDF environment. Run the following commands in the ESP-IDF terminal:
-idf.py set-target esp32s3
-idf.py build
+- idf.py set-target esp32s3
+- idf.py build
 The generated firmware file is available at build/smart_vehicle.bin after a successful build.
 Project Status
-The firmware has been successfully compiled for ESP32-S3 using ESP-IDF v5.4.5. Since the hardware is not currently available, I have not flashed or tested the firmware on a physical board.
+- The firmware has been successfully compiled for ESP32-S3 using ESP-IDF v5.4.5. Since the hardware is not currently available, I have not flashed or tested the firmware on a physical board.
 
 This is an initial firmware implementation focused on peripheral communication. The current code uses a separate GPS interface and the MPU6050 as a preliminary alternative to the proposed integrated 4G/GNSS module and BMI270 sensor. An external CAN transceiver is required for CAN bus communication.
 Future Improvements
