@@ -8,6 +8,8 @@ Tools Used
 - Embedded C
 - FreeRTOS
 - ESP32-S3
+
+- 
 Current Implementation
 - GPS communication using UART2 to receive raw NMEA data.
 - 4G modem UART initialization and a basic AT command transmission function.
@@ -15,6 +17,8 @@ Current Implementation
 - Basic I2C initialization and read function for the MPU6050 motion sensor.
 - Separate FreeRTOS tasks for GPS and CAN reception.
 - Status LED control using GPIO.
+
+- 
 GPIO Configuration
 Module	Interface	GPIO pins
 GPS	UART2	TX: 17, RX: 16
@@ -24,15 +28,6 @@ MPU6050	I2C	SDA: 21, SCL: 8
 Status LED	GPIO	2
 
 
-Project Structure
-main/
-├── main.c          # Main application and task creation
-├── header.h        # Common function declarations
-├── gps.c           # GPS communication
-├── modem.c         # Cellular modem communication
-├── vehicle_can.c   # CAN communication
-├── mpu6050.c       # Motion sensor interface
-└── CMakeLists.txt  # Component build configuration
 How to Build
 Open the project folder in VS Code and activate the ESP-IDF environment. Run the following commands in the ESP-IDF terminal:
 idf.py set-target esp32s3
